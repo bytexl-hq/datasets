@@ -3,78 +3,91 @@
         "id": "spotify-tracks",
         "title": "Spotify Tracks",
         "description": "This dataset contains detailed information about various Spotify tracks. Each record represents a track with attributes such as track ID, name, genre, artists involved, album name, popularity score, duration in milliseconds, and whether the track is explicit. It provides a comprehensive view of different tracks, which can be used for various machine learning tasks like music recommendation, genre classification, and popularity prediction.",
-        "file": "spotify_tracks.csv"
+        "file": "spotify_tracks.csv",
+        "credits": "Spotify Tracks Dataset by Maharshi Pandya, https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset. License: BSD (as labelled by the uploader). Data collected from the Spotify Web API; track data © its respective rights holders."
     },
     {
         "id": "lung-cancer",
         "title": "Lung Cancer",
         "description": "This dataset contains information related to various factors and symptoms associated with lung cancer. Each record represents an individual's data, including demographic information, lifestyle habits, and health conditions. This dataset is valuable for studying the correlation between these factors and the presence of lung cancer, and can be used for machine learning tasks such as classification, prediction, and risk assessment.",
-        "file": "lung_cancer.csv"
+        "file": "lung_cancer.csv",
+        "credits": "Lung Cancer (Survey) by mysarahmadbhat, https://www.kaggle.com/datasets/mysarahmadbhat/lung-cancer. License: CC0 1.0 Universal (Public Domain), https://creativecommons.org/publicdomain/zero/1.0/."
     },
     {
-        "id": "housing",
-        "title": "Housing",
-        "description": "This dataset contains information about housing prices in various neighborhoods. Each record represents a property and includes various features related to the property and its location. This dataset is useful for studying the factors influencing housing prices and can be applied to regression tasks, price prediction, and real estate market analysis.",
-        "file": "housing.csv"
+        "id": "california-housing",
+        "title": "California Housing",
+        "description": "This dataset contains housing information for California, derived from the 1990 U.S. Census. Each record represents a census block group, a small geographic area of roughly 600 to 3,000 people, and includes its location, median house age, total rooms and bedrooms, population, households, median income, median house value, and proximity to the ocean. This dataset is useful for regression tasks, house value prediction, and exploring how location and income relate to housing prices. Values are aggregated by area, not individual homes, and reflect 1990 prices.",
+        "file": "california_housing.csv",
+        "credits": "California Housing Prices by camnugent, https://www.kaggle.com/datasets/camnugent/california-housing-prices. License: CC0 1.0 Universal (Public Domain), https://creativecommons.org/publicdomain/zero/1.0/. Original data: Pace, R. K. and Barry, R. (1997), \"Sparse Spatial Autoregressions,\" Statistics and Probability Letters 33, 291–297; distributed via StatLib (Carnegie Mellon University). Derived from the 1990 U.S. Census."
     },
     {
         "id": "heart-diseases",
         "title": "Heart Diseases",
-        "description": "This dataset contains comprehensive information about various factors related to heart diseases. Each record represents an individual's medical and lifestyle data, including demographic information, health metrics, and behaviors. This dataset is valuable for studying the correlation between these factors and the presence of heart disease, and can be used for machine learning tasks such as classification, risk prediction, and patient profiling.",
-        "file": "heart_diseases.csv"
+        "description": "This dataset contains information related to individuals and their risk factors for heart disease. The data includes demographic information such as age and gender, as well as medical history, lifestyle factors, and symptoms associated with heart disease. The target variable indicates whether an individual has been diagnosed with heart disease or not.",
+        "file": "heart_diseases.csv",
+        "credits": "Heart Disease prediction by rashadrmammadov, https://www.kaggle.com/datasets/rashadrmammadov/heart-disease-prediction. License: CC0 1.0 Universal (Public Domain), https://creativecommons.org/publicdomain/zero/1.0/."
     },
     {
         "id": "nse-stocks",
         "title": "NSE Stocks",
-        "description": "This dataset contains historical stock market data from the National Stock Exchange (NSE) of India. Each record represents daily trading data for various stocks, including information on open and close prices, high and low prices, trading volume, and more. This dataset is useful for financial analysis, stock price prediction, and studying market trends.",
-        "file": "nse-stocks.csv.zip"
+        "description": "This dataset contains historical stock market data for companies listed on the National Stock Exchange (NSE) of India. Each record represents daily trading data for a stock, including prices (open, high, low, close) and trading volume. This dataset is useful for financial analysis, time series forecasting, studying returns and volatility, and exploring market trends. Data is historical and for educational use only. It is not investment advice.",
+        "file": "nse-stocks.zip",
+        "credits": "India Stock Market (daily updated) by Larxel (andrewmvd), https://www.kaggle.com/datasets/andrewmvd/india-stock-market. License: CC0 1.0 (Public Domain), https://creativecommons.org/publicdomain/zero/1.0/. Underlying data: National Stock Exchange of India."
     },
     {
         "id": "titanic-passengers",
         "title": "Titanic Passengers",
         "description": "This dataset contains information about the passengers who were on board the RMS Titanic. Each record includes demographic and socio-economic data about the passengers, along with their survival status. This dataset is widely used for machine learning tasks such as classification, survival prediction, and exploratory data analysis.",
-        "file": "titanic-passengers.csv"
+        "file": "titanic-passengers.csv",
+        "credits": "Titanic Passenger Survival Data (train set). Obtained via the R package \"titanic\" by Paul Hendricks (CRAN, CC0 for the package), https://cran.r-project.org/package=titanic. Data originates from the Kaggle Titanic competition, https://www.kaggle.com/c/titanic/data, derived from passenger records compiled by Encyclopedia Titanica (data prepared by F. Harrell and T. Cason)."
     },
     {
         "id": "world-cup-2022",
         "title": "World Cup 2022",
         "description": "This dataset contains information about the 2022 FIFA World Cup teams, including their group assignments and FIFA rankings. Each record represents a team, providing data on the group's name, the team's name, and its FIFA ranking. This dataset is useful for analyzing team performance, group dynamics, and making predictions for the tournament.",
-        "file": "world_cup_2022.csv"
+        "file": "world_cup_2022.csv",
+        "credits": "Data Source: FIFA World Cup Qatar 2022™ Participating Countries List published by the Japan Football Association (JFA), https://www.jfa.jp/samuraiblue/worldcup_2022/team.html"
     },
     {
         "id": "brisbane-water-quality",
         "title": "Brisbane Water Quality",
         "description": "This dataset contains information about water quality measurements in Brisbane. Each record includes data on various water quality parameters such as pH, turbidity, and contaminant levels, collected from different locations over time. This dataset is valuable for environmental analysis, monitoring water quality trends, and assessing the impact of environmental policies.",
-        "file": "brisbane_water_quality.csv"
+        "file": "brisbane_water_quality.csv",
+        "credits": "Pumicestone Passage Bulcock Beach – Water quality monitoring, Queensland Government (Department of the Environment, Tourism, Science and Innovation), https://www.data.qld.gov.au/dataset/wq-monitoring-pumicestone-passage."
     },
     {
         "id": "coffee-sales",
         "title": "Coffee Sales",
         "description": "This dataset contains information about coffee sales transactions. Each record includes details such as the date and time of the transaction, payment type, transaction ID, amount of money spent, and the type of coffee purchased. This dataset is useful for analyzing sales patterns, customer preferences, and revenue trends in the coffee business.",
-        "file": "coffee_sales.csv"
+        "file": "coffee_sales.csv",
+        "credits": "Coffee Sales by Yaroslav Isaienkov, https://www.kaggle.com/datasets/ihelon/coffee-sales. License: CC0 1.0 Universal (Public Domain), https://creativecommons.org/publicdomain/zero/1.0/."
     },
     {
-    "id": "bbc-news-classification",
-    "title": "BBC News Classification",
-    "description": "This dataset contains news articles from the BBC, each labelled with one of five categories (business, entertainment, politics, sport, tech). It is divided into a training set and a test set, and is intended for building and evaluating document classification models.",
-    "file": "bbc-news-classification.csv"
-   },
+        "id": "bbc-news-classification",
+        "title": "BBC News Classification",
+        "description": "This dataset contains news articles from the BBC, each labelled with one of five categories (business, entertainment, politics, sport, tech). It is divided into a training set and a test set, and is intended for building and evaluating document classification models.",
+        "file": "bbc-news-classification.csv",
+        "credits": "BBC News Classification. Articles © BBC. Dataset compiled by D. Greene and P. Cunningham, \"Practical Solutions to the Problem of Diagonal Dominance in Kernel Document Clustering,\" Proc. ICML 2006, http://mlg.ucd.ie/datasets/bbc.html. Obtained via Kaggle \"learn-ai-bbc\"."
+    },
     {
         "id": "disney-plus-titles",
         "title": "Disney Plus Titles",
         "description": "This dataset contains information about titles available on Disney Plus. Each record includes details such as show ID, type (movie or TV show), title, director, cast, country, date added to the platform, release year, rating, duration, genres, and a brief description. This dataset is useful for analyzing the content library of Disney Plus, exploring trends in genres and ratings, and studying the availability of content across different countries.",
-        "file": "disney_plus_titles.csv"
+        "file": "disney_plus_titles.csv",
+        "credits": "Disney+ Movies and TV Shows compiled by Shivam Bansal, accessed via Kaggle: https://www.kaggle.com/datasets/shivamb/disney-movies-and-tv-shows"
     },
     {
         "id": "imdb-top-1000",
         "title": "IMDB Top 1000 Movies",
         "description": "This dataset contains information about the top 1000 movies as rated on IMDB. Each record includes details such as the movie title, director, cast, country, release year, genre, duration, and IMDB rating. This dataset is useful for analyzing the characteristics of top-rated movies, exploring trends in genres, and studying the impact of different directors and actors on movie ratings.",
-        "file": "imdb_top_1000.csv"
+        "file": "imdb_top_1000.csv",
+        "credits": "IMDB Movies Dataset compiled by Harshit Shankhdhar, accessed via Kaggle: https://www.kaggle.com/datasets/harshitshankhdhar/imdb-dataset-of-top-1000-movies-and-tv-shows"
     },
     {
         "id": "laptop-prices",
         "title": "Laptop Prices",
         "description": "This dataset contains information about various laptops and their prices. Each record includes details such as the brand, model, processor type, RAM size, storage capacity, screen size, operating system, and price. This dataset is useful for analyzing trends in laptop specifications and prices, comparing different brands and models, and studying the impact of various features on the pricing of laptops.",
-        "file": "laptop_prices.csv"
+        "file": "laptop_prices.csv",
+        "credits": "Laptop Price Dataset (April 2024), accessed via Kaggle: https://www.kaggle.com/datasets/keremabdullahoglu/laptop-price-dataset-april-2024. Data originally from eBay listings (April 2024)."
     }
 ]
